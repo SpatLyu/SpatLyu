@@ -1,6 +1,8 @@
 <h1 align="center">
+
 Hi there👋, I’m Wenbo Lyu (吕文博) 🌌
 </h1>
+
 <!-- <h4 align="center">Loves Programming and Open Source!</h3> -->
 
 [![GitHub
@@ -15,21 +17,31 @@ Badge](https://img.shields.io/badge/-lyu.geosocial@gmail.com-c14438?style=flat-s
 Views](https://komarev.com/ghpvc/?username=SpatLyu&label=Profile%20views&color=44be16&style=flat)](https://komarev.com/ghpvc/?username=SpatLyu&label=Profile%20views&color=44be16&style=flat)
 
 <p align="center">
+
 <table>
+
 <tr>
+
 <td>
+
 <img src="https://github-stats-extended.vercel.app/api?username=SpatLyu" />
 </td>
+
 <td>
+
 <img src="https://github-profile-repo.vercel.app/?username=SpatLyu" style="width: 100%;"/>
 </td>
+
 </tr>
+
 </table>
+
 </p>
 
 I use these R packages a lot:
 
 <p align="left">
+
 <a href="https://github.com/RcppCore/Rcpp"         ><img 
 src="./logos/Rcpp.png"                  width="50px"/></a>
 <a href="https://github.com/tidyverse/dplyr"       ><img 
@@ -67,6 +79,7 @@ src="./logos/data.table.png"            width="50px"/></a>
 I authored and maintain these R packages:
 
 <p align="left">
+
 <a href="https://github.com/ausgis/GD"             ><img 
 src="./logos/gd.png"                    width="50px"/></a>
 <a href="https://github.com/ausgis/geocomplexity"  ><img 
@@ -109,7 +122,7 @@ src="./logos/itmsa.png"                 width="50px"/></a>
 - 🔬 Currently, my work centers on **information theory** for
   quantifying *information flow* and *variable interactions*,
   **statistical physics methods** for characterizing *spatiotemporal
-  processes*, **dynamical systems theory** for detecting *dynamic
+  processes*, **dynamical systems theory** for unveiling *dynamic
   causality*, as well as **virtual intervention computation** for
   inferring *interventional causality*. I aim to integrate these
   approaches to better understand and address complex challenges in

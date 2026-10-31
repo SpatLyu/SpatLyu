@@ -8,7 +8,7 @@ Hi there👋, I’m Wenbo Lyu (吕文博) 🌌
 [![GitHub
 followers](https://img.shields.io/github/followers/SpatLyu?label=Follow&style=social)](https://github.com/SpatLyu/?tab=follow)
 [![ZhiHu
-Badge](https://img.shields.io/badge/1320-blue?logo=zhihu&logoColor=blue&label=Follower&labelColor=white&color=blue)](https://www.zhihu.com/people/lyu-geosocial)
+Badge](https://img.shields.io/badge/1321-blue?logo=zhihu&logoColor=blue&label=Follower&labelColor=white&color=blue)](https://www.zhihu.com/people/lyu-geosocial)
 [![](https://img.shields.io/badge/buy%20me%20a-Coffee-purple.svg)](https://spatlyu.github.io/posts/posts-picture/alipay.jpg)
 [![Gmail
 Badge](https://img.shields.io/badge/-lyu.geosocial@gmail.com-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:lyu.geosocial@gmail.com)](mailto:lyu.geosocial@gmail.com)
@@ -124,12 +124,12 @@ src="./logos/itmsa.png"                 width="50px"/></a>
   **statistical physics methods** for characterizing *spatiotemporal
   processes*, **dynamical systems theory** for unveiling *dynamic
   causality*, as well as **virtual intervention computation** for
-  inferring *interventional causality*. I aim to integrate these
-  approaches to better understand and address complex challenges in
-  *urban sustainability*, *climate change mitigation*, and broader
-  global issues.
+  inferring *interventional causality*. I aim to integrate these methods
+  to better understand and address complex challenges in *urban
+  sustainability*, *climate change mitigation*, and broader global
+  issues.
 - 😄 I look forward to working with friends of all backgrounds to
-  explore the fun of **statistics** and **programming**!
+  explore the fun of **data science** and **programming**!
 - 📫 How to reach me: message me at
   [*zhihu*](https://www.zhihu.com/people/lyu-geosocial) and
   [*mastodon*](https://mastodon.social/@SpatLyu)!

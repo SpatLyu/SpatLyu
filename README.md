@@ -114,11 +114,11 @@ src="./logos/itmsa.png"                 width="50px"/></a>
 
 ### 🧐 About
 
-<!-- - 🔭 I am currently a research assistant at *The Hong Kong University of Science and Technology (Guangzhou)* and *The Hong Kong Polytechnic University*. -->
+<!-- - 🔭 I am currently a research assistant at *The Hong Kong Polytechnic University* and *The Hong Kong University of Science and Technology (Guangzhou)*. -->
 
-- 🏄 My research interests lie in **advancing methodologies in spatial
-  causal inference** and **developing high-performance computational
-  tools**, with a primary focus on *R packages*.
+- 🏄 My research interests center on **methodological advances in
+  data-driven knowledge discovery** and **high-performance statistical
+  computing**, with an emphasis on developing *R packages*.
 - 🔬 Currently, my work centers on **information theory** for
   quantifying *information flow* and *variable interactions*,
   **statistical physics methods** for characterizing *spatiotemporal

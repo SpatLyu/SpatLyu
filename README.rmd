@@ -108,4 +108,4 @@ src="./logos/itmsa.png"                 width="50px"/></a>
 - 🔬 Currently, my work focuses on **information theory** for quantifying *information flow* and *variable interactions*, **nonlinear dynamics** for characterizing *spatiotemporal processes*, as well as **generative models** for inferring *interventional causality*. I aim to integrate these methods to better understand and address complex challenges in *urban sustainability*, *climate change mitigation*, and broader global issues.
 - 😄 I look forward to working with friends of all backgrounds to explore the fun of **data science** and **programming**!
 - 📫 How to reach me: message me at [*zhihu*](https://www.zhihu.com/people/lyu-geosocial) and [*mastodon*](https://mastodon.social/@SpatLyu)!
-- 💬 Ping me about #GeoInformatics, #Statistics, #Causality, #R, #C++, #Python and anything you like!
+- 💬 Ping me about #Causation, #Dynamics, #Complexity, #GIScience, #R, #C++, #Python and anything you like!
